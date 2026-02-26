@@ -2,25 +2,90 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #001828;
+  /* Midnight Blue */
+  --primary: #c9933f;
+  /* Kutch Gold */
+  --primary-foreground: #ffffff;
+  --secondary: #001828;
+  --secondary-foreground: #ffffff;
+  --accent: #003358;
+  --muted: #f4f4f4;
+  --muted-foreground: #666666;
+  --glass: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(0, 24, 40, 0.1);
+}
+
+.dark {
+  --background: #000c14;
+  /* Deep Night Blue */
+  --foreground: #f0f4f8;
+  --primary: #c9933f;
+  --primary-foreground: #ffffff;
+  --secondary: #c9933f;
+  --secondary-foreground: #001828;
+  --accent: #c9933f;
+  --muted: #001828;
+  --muted-foreground: #a0aec0;
+  --glass: rgba(0, 12, 20, 0.85);
+  --glass-border: rgba(201, 147, 63, 0.2);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-darkblue: #001c30;
+  --color-gold: #c9933f;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
 }
 
-body {
+section {
+  scroll-margin-top: 80px;
+}
+
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #c9933f, #e2b166);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-pattern {
+  background-image: radial-gradient(circle at 2px 2px, rgba(201, 147, 63, 0.1) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b07e32;
 }
