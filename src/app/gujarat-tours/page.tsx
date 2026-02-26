@@ -38,11 +38,11 @@ const GujaratToursPage = () => {
             <Navbar />
 
             {/* Cinematic Header */}
-            <section className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-foreground">
+            <section className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-[#001828]">
                 <div className="absolute inset-x-0 bottom-0 h-48 lg:h-64 bg-gradient-to-t from-background to-transparent z-10" />
                 <div className="absolute inset-0 opacity-40 z-0">
                     <img src="/images/hero-rann.png" alt="Background" className="w-full h-full object-cover blur-sm" />
-                    <div className="absolute inset-0 bg-foreground/60" />
+                    <div className="absolute inset-0 bg-[#001828]/60" />
                 </div>
 
                 <div className="container mx-auto px-4 relative z-20 text-center">
@@ -72,7 +72,7 @@ const GujaratToursPage = () => {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 transition={{ delay: idx * 0.1 }}
                                 whileHover={{ y: -12 }}
-                                className="bg-white dark:bg-foreground/5 p-10 rounded-[2.5rem] shadow-2xl border-2 border-primary/5 hover:border-primary/20 group transition-all duration-500 overflow-hidden"
+                                className="bg-background p-10 rounded-[2.5rem] shadow-2xl border-2 border-foreground/10 hover:border-primary/20 group transition-all duration-500 overflow-hidden"
                             >
                                 <div className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 group-hover:rotate-6 transition-transform ${tour.theme === 'blue' ? 'bg-blue-500/10 text-blue-500' :
                                     tour.theme === 'amber' ? 'bg-amber-500/10 text-amber-500' :
@@ -98,7 +98,7 @@ const GujaratToursPage = () => {
                     </div>
 
                     {/* Custom Tour CTA */}
-                    <div className="bg-foreground text-white rounded-[3rem] p-10 md:p-16 lg:p-20 flex flex-col lg:flex-row items-center justify-between gap-12 border-b-8 border-primary relative overflow-hidden">
+                    <div className="bg-[#001828] text-white rounded-[3rem] p-10 md:p-16 lg:p-20 flex flex-col lg:flex-row items-center justify-between gap-12 border-b-8 border-primary relative overflow-hidden">
                         <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 blur-3xl pointer-events-none" />
                         <div className="max-w-xl text-center lg:text-left relative z-10">
                             <h2 className="text-3xl md:text-5xl font-black mb-6 leading-tight">Want a <span className="text-primary italic">Customized</span> <br />State Tour?</h2>

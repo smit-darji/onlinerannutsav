@@ -48,11 +48,11 @@ const PackagesPage = () => {
             <Navbar />
 
             {/* Cinematic Header */}
-            <section className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-foreground">
+            <section className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-[#001828]">
                 <div className="absolute inset-x-0 bottom-0 h-48 lg:h-64 bg-gradient-to-t from-background to-transparent z-10" />
                 <div className="absolute inset-0 opacity-40 z-0">
                     <img src="/images/hero-rann.png" alt="Background" className="w-full h-full object-cover blur-sm" />
-                    <div className="absolute inset-0 bg-foreground/60" />
+                    <div className="absolute inset-0 bg-[#001828]/60" />
                 </div>
 
                 <div className="container mx-auto px-4 relative z-20 text-center">
@@ -82,11 +82,11 @@ const PackagesPage = () => {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 transition={{ duration: 0.6, delay: idx * 0.1 }}
                                 whileHover={{ y: -15 }}
-                                className="bg-white dark:bg-foreground/5 rounded-[3rem] lg:rounded-[4rem] overflow-hidden shadow-2xl border-2 border-primary/5 hover:border-primary/20 flex flex-col h-full group transition-all duration-700"
+                                className="bg-background rounded-[3rem] lg:rounded-[4rem] overflow-hidden shadow-2xl border-2 border-foreground/10 hover:border-primary/20 flex flex-col h-full group transition-all duration-700"
                             >
                                 <div className="relative h-[350px] lg:h-[450px] overflow-hidden">
                                     <ImageWithFallback src={pkg.img} alt={pkg.title} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
-                                    <div className="absolute inset-0 bg-gradient-to-t from-foreground via-foreground/20 to-transparent opacity-80" />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-[#001828] via-[#001828]/20 to-transparent opacity-80" />
                                     <div className="absolute bottom-8 left-8 right-8 lg:bottom-12 lg:left-12 lg:right-12 flex justify-between items-end border-t border-primary/20 pt-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
                                         <div className="max-w-[70%]">
                                             <h3 className="text-3xl lg:text-4xl font-black text-white mb-2 uppercase tracking-tight">{pkg.title}</h3>

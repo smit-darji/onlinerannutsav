@@ -50,11 +50,11 @@ const ThingsToDoPage = () => {
         <main className="min-h-screen bg-background text-foreground overflow-x-hidden">
             <Navbar />
 
-            <section ref={targetRef} className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-foreground">
+            <section ref={targetRef} className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-[#001828]">
                 <div className="absolute inset-x-0 bottom-0 h-48 lg:h-64 bg-gradient-to-t from-background to-transparent z-10" />
                 <div className="absolute inset-0 opacity-40 z-0">
                     <img src="/images/hero-rann.png" alt="Background" className="w-full h-full object-cover blur-sm" />
-                    <div className="absolute inset-0 bg-foreground/60" />
+                    <div className="absolute inset-0 bg-[#001828]/60" />
                 </div>
 
                 <motion.div
@@ -117,7 +117,7 @@ const ThingsToDoPage = () => {
                                             viewport={{ once: true }}
                                             transition={{ delay: idx * 0.1, duration: 0.6 }}
                                             whileHover={{ y: -12 }}
-                                            className="bg-white dark:bg-foreground/5 p-10 lg:p-12 rounded-[3.5rem] shadow-2xl border-2 border-primary/5 hover:border-primary/40 transition-all duration-500 group relative overflow-hidden h-full flex flex-col"
+                                            className="bg-background p-10 lg:p-12 rounded-[3.5rem] shadow-2xl border-2 border-foreground/10 hover:border-primary/40 transition-all duration-500 group relative overflow-hidden h-full flex flex-col"
                                         >
                                             <div className="absolute inset-0 opacity-[0.03] group-hover:opacity-[0.06] transition-opacity duration-1000">
                                                 <ImageWithFallback

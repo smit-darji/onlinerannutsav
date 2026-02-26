@@ -26,11 +26,11 @@ const GalleryPage = () => {
             <Navbar />
 
             {/* Cinematic Header */}
-            <section className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-foreground">
+            <section className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-[#001828]">
                 <div className="absolute inset-x-0 bottom-0 h-48 lg:h-64 bg-gradient-to-t from-background to-transparent z-10" />
                 <div className="absolute inset-0 opacity-40 z-0">
                     <img src="/images/hero-rann.png" alt="Background" className="w-full h-full object-cover blur-sm" />
-                    <div className="absolute inset-0 bg-foreground/60" />
+                    <div className="absolute inset-0 bg-[#001828]/60" />
                 </div>
 
                 <motion.div
@@ -62,7 +62,7 @@ const GalleryPage = () => {
                 <div className="container mx-auto px-4 relative">
                     {/* Filter Bar */}
                     <div className="flex flex-col items-center mb-16 lg:mb-24">
-                        <div className="flex flex-wrap justify-center gap-4 p-4 lg:p-5 bg-background dark:bg-foreground/30 backdrop-blur-xl rounded-[2.5rem] border-2 border-primary/10 shadow-2xl">
+                        <div className="flex flex-wrap justify-center gap-4 p-4 lg:p-5 bg-background backdrop-blur-xl rounded-[2.5rem] border-2 border-foreground/10 shadow-2xl">
                             {categories.map(c => (
                                 <button
                                     key={c}
@@ -99,7 +99,7 @@ const GalleryPage = () => {
                                 >
                                     <img src={photo.url} alt={photo.cat} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
 
-                                    <div className="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
+                                    <div className="absolute inset-0 bg-gradient-to-t from-[#001828]/90 via-[#001828]/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
                                         <div className="flex justify-between items-end border-t border-primary/20 pt-6 transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
                                             <div className="space-y-1">
                                                 <span className="text-primary font-black text-[10px] uppercase tracking-widest block">{photo.cat}</span>

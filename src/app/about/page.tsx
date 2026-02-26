@@ -18,11 +18,11 @@ const AboutPage = () => {
             <Navbar />
 
             {/* Cinematic Header */}
-            <section className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-foreground">
+            <section className="relative pt-48 lg:pt-64 pb-32 lg:pb-48 overflow-hidden bg-[#001828]">
                 <div className="absolute inset-x-0 bottom-0 h-48 lg:h-64 bg-gradient-to-t from-background to-transparent z-10" />
                 <div className="absolute inset-0 opacity-40 z-0">
                     <img src="/images/hero-rann.png" alt="Background" className="w-full h-full object-cover blur-sm" />
-                    <div className="absolute inset-0 bg-foreground/60" />
+                    <div className="absolute inset-0 bg-[#001828]/60" />
                 </div>
 
                 <div className="container mx-auto px-4 relative z-20 text-center">
@@ -60,7 +60,7 @@ const AboutPage = () => {
                             <p className="text-base text-foreground/50 mb-10 leading-relaxed font-medium">
                                 We are committed to preserving the heritage of Kutch while providing a world-class luxury experience. Every guest journey we craft is a tribute to the legendary hospitality of Gujarat.
                             </p>
-                            <button className="bg-foreground text-white dark:bg-primary px-8 py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:scale-105 active:scale-95 transition-all shadow-xl shadow-primary/20 flex items-center gap-3">
+                            <button className="bg-[#001828] dark:bg-primary text-white px-8 py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:scale-105 active:scale-95 transition-all shadow-xl shadow-primary/20 flex items-center gap-3">
                                 Explore Our Story <ArrowRight size={14} />
                             </button>
                         </motion.div>
@@ -86,7 +86,7 @@ const AboutPage = () => {
                                 initial={{ opacity: 0, y: 30 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 transition={{ delay: idx * 0.1 }}
-                                className="bg-white dark:bg-foreground/5 p-8 lg:p-12 rounded-[2.5rem] lg:rounded-[3.5rem] text-center border-2 border-primary/5 shadow-2xl group hover:border-primary/20 transition-all duration-500"
+                                className="bg-background p-8 lg:p-12 rounded-[2.5rem] lg:rounded-[3.5rem] text-center border-2 border-foreground/10 shadow-2xl group hover:border-primary/20 transition-all duration-500"
                             >
                                 <div className="w-12 h-12 lg:w-16 lg:h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mx-auto mb-8 group-hover:bg-primary group-hover:text-white transition-all transform group-hover:rotate-6 duration-500 shadow-xl">
                                     <stat.icon size={28} />
@@ -97,7 +97,7 @@ const AboutPage = () => {
                         ))}
                     </div>
 
-                    <div className="bg-foreground text-white rounded-[3rem] p-12 lg:p-24 relative overflow-hidden border-b-8 border-primary">
+                    <div className="bg-[#001828] text-white rounded-[3rem] p-12 lg:p-24 relative overflow-hidden border-b-8 border-primary">
                         <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 blur-[120px] pointer-events-none" />
                         <div className="relative z-10 max-w-4xl">
                             <h2 className="text-3xl md:text-5xl font-black mb-10 leading-tight">Our Commitment to <br /><span className="text-primary italic">Sustainability</span></h2>

@@ -42,6 +42,13 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/* Smooth Theme Transition Effect */
+*,
+*::before,
+*::after {
+  transition: background-color 500ms ease, color 500ms ease, border-color 500ms ease, box-shadow 500ms ease, fill 500ms ease, stroke 500ms ease, opacity 500ms ease, filter 500ms ease;
+}
+
 body {
   color: var(--foreground);
   background: var(--background);

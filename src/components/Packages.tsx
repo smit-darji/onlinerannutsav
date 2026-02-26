@@ -110,7 +110,7 @@ const Packages = () => {
                                         href={pkg.title.includes("1 Night") ? "/packages/1n-2d" :
                                             pkg.title.includes("2 Night") ? "/packages/2n-3d" :
                                                 "/packages/3n-4d"}
-                                        className="bg-foreground text-background px-6 py-3 rounded-xl font-black text-[11px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all active:scale-95 shadow-xl"
+                                        className="bg-[#001828] dark:bg-primary text-white px-6 py-3 rounded-xl font-black text-[11px] uppercase tracking-widest hover:bg-primary transition-all active:scale-95 shadow-xl"
                                     >
                                         Details
                                     </Link>
@@ -121,7 +121,7 @@ const Packages = () => {
                 </div>
 
                 <div className="flex justify-center mt-16">
-                    <Link href="/packages" className="group flex items-center gap-4 bg-foreground text-background px-10 py-5 rounded-2xl font-black text-lg uppercase tracking-widest hover:bg-primary hover:text-white hover:scale-105 transition-all shadow-xl active:scale-95">
+                    <Link href="/packages" className="group flex items-center gap-4 bg-[#001828] dark:bg-primary text-white px-10 py-5 rounded-2xl font-black text-lg uppercase tracking-widest hover:bg-primary hover:scale-105 transition-all shadow-xl active:scale-95">
                         View All Packages <ArrowRight size={20} className="group-hover:translate-x-2 transition-transform" />
                     </Link>
                 </div>
